@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>DhruvXO</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<h1>DhruvXO Game</h1>
+
+<input id="playerName" placeholder="Enter your name">
+
+<select id="mode">
+<option value="friend">Friend Mode</option>
+<option value="ai">AI Hard Mode</option>
+</select>
+
+<div id="board"></div>
+
+<h2 id="status"></h2>
+
+<div id="dashboard">
+<h3>Winners</h3>
+<ul id="winnerList"></ul>
+</div>
+
+<button onclick="restart()">Restart</button>
+
+<audio id="clickSound" src="click.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
